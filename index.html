@@ -138,7 +138,6 @@
 
    
     <section id="doctors" class="doctors-wrapper">
-        
        
         <h2 class="section-title">Female Specialists</h2>
         <div class="doc-grid">
@@ -228,7 +227,7 @@
                         <p class="doc-meta"><i class="far fa-clock"></i> 5 PM - 9 PM</p>
                         <span class="doc-fee">Fee: 3000 PKR</span>
                     </div>
-                    <button class="btn btn-primary btn-sm"><i class="fas fa-phone"></i> Contact: 0300-1122334</button>
+                    <button class="btn btn-primary btn-sm"><i class="fas fa-phone"></i> Contact: 0300-8978021</button>
                 </div>
             </div>
             <div class="doc-card">
@@ -468,6 +467,63 @@
             <p>&copy; 2026 Indus Medicare. All Rights Reserved.</p>
         </div>
     </footer>
+     <script>
+       
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+    
+        const track1 = document.getElementById('track1');
+        const slides1 = document.querySelectorAll('#track1 .slide');
+        let idx1 = 0;
+        function moveSlider1() {
+            idx1++;
+            if(idx1 >= slides1.length) idx1 = 0;
+            track1.style.transform = `translateX(-${idx1 * 100}%)`;
+        }
+        setInterval(moveSlider1, 3000);
+
+        const track2 = document.getElementById('track2');
+        const slides2 = document.querySelectorAll('#track2 .slide');
+        let idx2 = 0;
+        function moveSlider2() {
+            idx2++;
+            if(idx2 >= slides2.length) idx2 = 0;
+            track2.style.transform = `translateX(-${idx2 * 100}%)`;
+        }
+        setInterval(moveSlider2, 4000);
+    </script> 
+    <!-- <script>
+const menuToggle = document.getElementById("mobile-menu");
+const navLinks = document.getElementById("nav-links");
+
+menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("active");
+});  -->
+
+ <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.getElementById("mobile-menu");
+    const navLinks = document.getElementById("nav-links");
+    const links = document.querySelectorAll(".nav-links a");
+
+    
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+    });
+
+    
+    links.forEach(function(link) {
+        link.addEventListener("click", function() {
+            navLinks.classList.remove("active");
+        });
+    });
+
+});
 
    
 </script>
@@ -492,6 +548,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 </script>
-</body>
+
 </body>
 </html>
